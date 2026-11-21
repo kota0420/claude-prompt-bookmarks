@@ -1,0 +1,45 @@
+{
+  "name": "prompt-bookmarks",
+  "version": "0.1.0",
+  "description": "入力欄の上にブックマークバーを出し、登録した指示やスラッシュコマンドをボタンで送る",
+  "author": { "name": "kota0420" },
+  "repository": "https://github.com/kota0420/claude-prompt-bookmarks",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "addButton": {
+      "type": "string",
+      "title": "「＋」のボタン",
+      "description": "バーに「＋」のボタンを出す（show: 出す / hide: 出さない。出さないのは、Claude に頼んで登録する人向け）",
+      "options": ["show", "hide"],
+      "default": "show"
+    },
+    "editButton": {
+      "type": "string",
+      "title": "「編集」のボタン",
+      "description": "バーに「編集」のボタンを出す（show: 出す / hide: 出さない。出さないのは、Claude に頼んで直す人向け。出さないと、バーからの変更・削除と編集画面は使えない）",
+      "options": ["show", "hide"],
+      "default": "show"
+    },
+    "hotkeys": {
+      "type": "string",
+      "title": "数字キー",
+      "description": "開いたフォルダの先頭 9 件を、入力欄が空のときに数字キー 1〜9 で押せるようにする（off: 使わない / digits: 使う）",
+      "options": ["off", "digits"],
+      "default": "off"
+    },
+    "typedText": {
+      "type": "string",
+      "title": "書きかけがあるときの動き",
+      "description": "入力欄に書きかけがあるときのボタンの動き（append: 送らずに、書きかけの末尾に足す / send: 書きかけに触れずに、ボタンの文を送る）",
+      "options": ["append", "send"],
+      "default": "append"
+    },
+    "branchPattern": {
+      "type": "string",
+      "title": "ブランチ名からプレースホルダに入れる正規表現",
+      "description": "今のブランチ名に当てる JavaScript の正規表現。名前付きキャプチャグループ (?<名前>…) に当たった部分が、同じ名前のプレースホルダ {名前} の欄に初めから入る。空なら何も入れない。例: (?:^|/)(?<issue>\\d+)[^/]*$ は feature/123-fix の 123 を {issue} に入れる。試験的な機能で、今後、形を変えるか、なくすことがある",
+      "default": ""
+    }
+  }
+}

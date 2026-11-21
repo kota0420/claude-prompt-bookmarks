@@ -1,0 +1,5 @@
+{
+  "extends": "../../.claude-plugin/types/tsconfig.json",
+  "compilerOptions": { "allowJs": true, "checkJs": true, "lib": ["es2023", "dom"], "types": [] },
+  "include": ["page.js", "model.js", "../shared.js", "window-claude.d.ts"]
+}

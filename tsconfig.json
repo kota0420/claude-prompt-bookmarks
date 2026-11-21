@@ -1,0 +1,12 @@
+{
+  "extends": "./.claude-plugin/types/tsconfig.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "allowImportingTsExtensions": true,
+    "lib": ["es2023", "esnext.typedarrays"]
+  },
+  "files": ["test/autoimport.test.tsx"],
+  "include": ["hooks", "src", "types", "test"],
+  "exclude": ["src/editor"]
+}

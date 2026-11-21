@@ -1,0 +1,6 @@
+{
+  "name": "prompt-bookmarks",
+  "description": "prompt-bookmarks（入力欄の上のブックマークバー）を入れるためのマーケットプレイス",
+  "owner": { "name": "kota0420" },
+  "plugins": [{ "name": "prompt-bookmarks", "source": "./" }]
+}

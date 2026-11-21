@@ -1,0 +1,16 @@
+.claude/settings.local.json
+node_modules/
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+*.log
+*.bak
+*.orig
+*.tmp
+tmp/
